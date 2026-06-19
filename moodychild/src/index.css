@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Space+Grotesk:wght@700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Fredoka', system-ui, -apple-system, sans-serif;
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+}
+
+/* Retro halftone style */
+.retro-halftone {
+  background-image: radial-gradient(rgba(0, 0, 0, 0.12) 18%, transparent 19%);
+  background-size: 10px 10px;
+}
+
+.retro-dotted-blue {
+  background-image: radial-gradient(#1e3a8a 18%, transparent 19%);
+  background-size: 12px 12px;
+}
+
+/* Wavy cut border style simulating scissors cut paper */
+.collage-cutout {
+  box-shadow: 6px 6px 0px 0px #000000;
+  border: 3px solid #000000;
+  transform: rotate(-1.5deg);
+}
+
+.collage-cutout-alt {
+  box-shadow: 6px 6px 0px 0px #000000;
+  border: 3px solid #000000;
+  transform: rotate(1.2deg);
+}
+
+/* Custom fun scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f0ff;
+  border-left: 2px solid #000;
+}
+::-webkit-scrollbar-thumb {
+  background: #FEE140;
+  border: 2px solid #000;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ff5e97;
+}
+
+/* Custom sticker animations and blob styling */
+@keyframes morph {
+  0% {
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+  }
+  50% {
+    border-radius: 30% 60% 70% 30% / 50% 60% 30% 60%;
+  }
+  100% {
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+  }
+}
+
+.animate-blob-morph {
+  animation: morph 6s ease-in-out infinite;
+}
+
+/* Plastic cover shining texture overlay */
+.retro-plastic-overlay {
+  background: linear-gradient(135deg, rgba(255,255,255,0.4) 0%, rgba(255,255,255,0) 50%, rgba(255,255,255,0.1) 51%, rgba(255,255,255,0) 100%);
+  pointer-events: none;
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "moodychild",
+  "description": "A daily mood tracking app for Gen Z users. Feel bright, cute, and fun like a sticker pack!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
